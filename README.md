@@ -6,6 +6,11 @@
 
 **Status:** the side mounting slots have been tested on a ToupTek EAF.
 
+## How it attaches
+
+The bottom rail mounts to the front of the SV535's Vixen mount with an M6 screw and a hex or square nut. The slot
+gives 25 mm of adjustment. The EAF bolts to the two slots in the side plate.
+
 ## Files
 
 | File | Use |
@@ -20,13 +25,14 @@
 |---|---|---|---|
 | Top holes | 2, spaced 20 mm apart | 5.6 mm diameter | M4 heat-set inserts |
 | Side slots, for the EAF | 2, spaced 18 mm apart | 4.5 mm wide, 23 mm of travel | M4 bolts |
-| Foot slot | 1 | 6.2 mm wide, 25 mm of travel | M6 bolt and 10 mm square nut |
+| Bottom rail slot, for the Vixen mount | 1 | 6.2 mm wide, 25 mm of travel | M6 screw and a hex or square nut |
 
 - **Check your inserts before printing.** Outside diameters vary by brand, so compare yours with the 5.6 mm holes
   and change both `d=5.6` values in the `.scad` file if needed.
 - **Check the insert length too.** The top holes go right through into the ring, and the plastic is about 6 mm deep
   at its thinnest point. A longer insert could stick out and press against the scope.
-- The nut sits in a 10.2 mm wide recess in the top of the foot, 4 mm deep.
+- The nut sits in a recess in the top of the bottom rail, 10.2 mm wide and 4 mm deep. It takes a hex or square nut that
+  measures 10 mm across the flats. A nut thicker than 4 mm will stand slightly proud, which is fine if nothing is in the way.
 
 ## Main dimensions
 
