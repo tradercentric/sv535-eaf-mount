@@ -11,6 +11,8 @@
 The bottom rail mounts to the front of the SV535's Vixen mount with an M6 screw and a hex or square nut. The slot
 gives 25 mm of adjustment. The EAF bolts to the two slots in the side plate.
 
+The two holes on top are for attaching a dovetail mount, using M4 screws into the heat-set inserts.
+
 ## Files
 
 | File | Use |
@@ -23,7 +25,7 @@ gives 25 mm of adjustment. The EAF bolts to the two slots in the side plate.
 
 | Feature | Quantity | Size | Hardware |
 |---|---|---|---|
-| Top holes | 2, spaced 20 mm apart | 5.6 mm diameter | M4 heat-set inserts |
+| Top holes, for a dovetail mount | 2, spaced 20 mm apart | 5.6 mm diameter | M4 heat-set inserts |
 | Side slots, for the EAF | 2, spaced 18 mm apart | 4.5 mm wide, 23 mm of travel | M4 bolts |
 | Bottom rail slot, for the Vixen mount | 1 | 6.2 mm wide, 25 mm of travel | M6 screw and a hex or square nut |
 
